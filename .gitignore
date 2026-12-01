@@ -1,9 +1,10 @@
-# Exclude local video folder and media files (documents only)
-视频/
+# Exclude media, test, and local scratch files (main body text only)
 *.mp4
 *.mkv
 *.mov
 *.avi
+notes/
+测试*
 
 # OS & editor junk
 .DS_Store
