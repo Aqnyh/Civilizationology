@@ -1,4 +1,5 @@
-# Exclude video and binary media files (documents only)
+# Exclude local video folder and media files (documents only)
+视频/
 *.mp4
 *.mkv
 *.mov
