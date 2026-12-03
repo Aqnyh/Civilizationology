@@ -1,7 +1,7 @@
 # *Civilizationology* (*Wenming Lun*) — Standardized English Academic Glossary
 
 > **Purpose**: Establish rigorous, invariant English equivalents for the core theoretical vocabulary, analytical labels, and classical/contemporary citations across *Civilizationology* (《文明论》).
-> **Scope**: Core framework (`README.md`, Chapters 05 & 07) with forward compatibility for Chapters 08–26.
+> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08 & 09) with forward compatibility for Chapters 10–26.
 
 ---
 
@@ -59,3 +59,25 @@
 | 人类文明新形态 | **New Form of Human Civilization** | Contemporary Chinese political discourse (2021). |
 | 全球文明倡议 | **Global Civilization Initiative (GCI)** | Contemporary Chinese diplomatic discourse (2023). |
 | 自主知识体系 | **Autonomous Knowledge System** | Contemporary Chinese academic discourse. |
+
+
+---
+
+## 4. Core, Forms, and Ideas (Chapter 09 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 文明的内核 | **The Core of Civilization** | Mutual constitution of order and meaning (Motivational formulation of Civilization-0, §9.5.1). |
+| 秩序与意义的互构 | **Mutual Constitution of Order and Meaning** | Order without meaning degenerates into an iron cage; meaning without order dissipates into emotion (§9.5.1). |
+| 唯一内核与无穷形态 | **Singular Core, Infinite Forms** | Functional core × local environmental constraints produces an open solution space of civilizational forms (§9.5.2). |
+| 四副面孔（状态 / 过程 / 社会事实 / 期望） | **Four Projections / Faces of Civilization** (**State**, **Process**, **Social Fact**, **Expectation**) | Projections of the same core onto four everyday questions (§9.0, §9.4.4). |
+| 秩序的三种深度（覆盖度 / 内化度 / 预期度） | **Three Depths of Order** (**Coverage**, **Internalization**, **Predictability**) | Operational dimensions of Civilization-as-State (§9.2.4). |
+| 人禽之辨 | **The Human–Beast Distinction** (*Ren–Qin zhi Bian*) | Classical Chinese motif of self-differentiation from animality (*Mencius*, *Liji*, *Xunzi*, §9.3.1). |
+| 病理对偶（铁笼 / 无根 / 失范 / 空想） | **Pathological Duals** (**Iron Cage**, **Rootlessness**, **Anomie**, **Untethered Fantasy**) | Failure modes of excess/deficit in order, meaning, norms, and expectation (§9.4.4, §9.11.2). |
+| 目的漂移 | **Goal Drift** | Pathological inversion wherein means (order, capability, growth) usurp ends (meaning, human flourishing) (§9.5.1, §9.6). |
+| 观念（L1–L4） | **Idea** (*Guannian*; **L1 Individual**, **L2 Group**, **L3 Institutionalized**, **L4 Civilizational Worldview**) | Acquirable, transmissible mental-cultural representation that constrains behavior and expectations (§9.8.8). |
+| 十二条观念力学命题 | **Twelve Propositions of Ideational Mechanics** | Cognitive constraints on how ideas form, resist facts, convert into behavior, and polarize (§9.9.9). |
+| 本能—观念—制度三层组织模型 | **Three-Tier Organizational Model (Instinct–Idea–Institution)** | Instinct supplies energy/defaults; ideas supply direction/permission; institutions supply stability/predictability (§9.10.1). |
+| 四条判据（A / B / C / D） | **Four Evaluative Criteria** (**A. Order Production**, **B. Meaning Production**, **C. Intergenerational Accumulation**, **D. Proceduralization of Fundamental Disagreement**) | Explicit normative criteria derived from the civilizational core (§9.11.2). |
+| 分歧的制度驯化 | **Institutional Domestication of Disagreement** | Translation of absolute/existential conflicts into negotiable, procedural, revisable disagreements (§9.11.6). |
+| 形式优先 / 程序驯化 / 双面性命题 | **Form-Priority / Procedural-Domestication / Dual-Valence Propositions** | Three testable propositions submitted to Civilizational Dynamics (§9.11.8). |
