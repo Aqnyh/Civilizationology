@@ -1,7 +1,7 @@
 # *Civilizationology* (*Wenming Lun*) — Standardized English Academic Glossary
 
 > **Purpose**: Establish rigorous, invariant English equivalents for the core theoretical vocabulary, analytical labels, and classical/contemporary citations across *Civilizationology* (《文明论》).
-> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08 & 09) with forward compatibility for Chapters 10–26.
+> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08, 09 & 10) with forward compatibility for Chapters 11–26.
 
 ---
 
@@ -81,3 +81,22 @@
 | 四条判据（A / B / C / D） | **Four Evaluative Criteria** (**A. Order Production**, **B. Meaning Production**, **C. Intergenerational Accumulation**, **D. Proceduralization of Fundamental Disagreement**) | Explicit normative criteria derived from the civilizational core (§9.11.2). |
 | 分歧的制度驯化 | **Institutional Domestication of Disagreement** | Translation of absolute/existential conflicts into negotiable, procedural, revisable disagreements (§9.11.6). |
 | 形式优先 / 程序驯化 / 双面性命题 | **Form-Priority / Procedural-Domestication / Dual-Valence Propositions** | Three testable propositions submitted to Civilizational Dynamics (§9.11.8). |
+
+
+---
+
+## 5. Categories, Epistemology, and the Discovery of Ideas (Chapter 10 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 八个分析尺度 | **Eight Analytical Scales** | Individual, Circle, Society, Collective/Organization, Enterprise, Regime, State, Global Social Institutions (§10.1.2). |
+| 圈子 | **Circle** (*Quanzi*) | Daily reproductive unit of Civilization-1 (family, friends, online communities; §10.2.2). |
+| 体制 vs. 制度 | **Regime** (*Tizhi*, rule apparatus) vs. **Institution** (*Zhidu*, rules themselves) | Executive–judicial–bureaucratic machine vs. the rule system itself (§10.1.2). |
+| 四类判据来源（A/B/C/D） | **Four Sources of Problem-Generating Criteria** (**A. Ideological**, **B. Interest**, **C. Functional**, **D. Epistemic**) | Only Type C is cross-stance testable (§10.3.1). |
+| 判据不可见律 / 利益不对称律 / 功能问题意识形态化律 / 命名即归属律 | **Four Empirical Generalizations**: **Invisibility of Criteria**, **Asymmetry of Interest**, **Ideologization of Functional Failure**, **Naming Is Attribution** | Illustrative cross-scale patterns (§10.3.2). |
+| 三类命题分层 | **Three-Tier Stratification of Propositions** (**Empirical**, **Normative**, **Unfalsifiable**) | Diagnostic for resolving intractable public debate (§10.4.6). |
+| 客观性的三级 | **Three Tiers of Objectivity** (**Tier 1 Factual Registration**, **Tier 2 Mechanism Interpretation**, **Tier 3 Criterion Selection**) | Operational discipline for non-partisan description (§10.4.7). |
+| 门轴 / 悬置 / 自然态度 / 背景 | **Hinges** (Wittgenstein) / ***Doxa*** (Bourdieu) / **Natural Attitude** (Husserl & Schutz) / **Background** (Searle) | Four Western theoretical pillars of unreflective certainty (§10.5.2). |
+| 成心 / 日用而不知 / 习矣而不察 / 正名 | ***Chengxin*** (*Zhuangzi*) / ***Riyong er Buzhi*** (*Zhouyi*) / ***Xi er Bucha*** (*Mencius*) / ***Zhengming*** (*Analects*) | Four classical Chinese designations matching the four Western pillars (§10.5.3). |
+| 观念的现象学规定 | **Phenomenological Specification of Ideas** | Unreflective certainty about the world; strongest when it looks like "reality itself" (§10.5.4). |
+| 权重命题 | **Weight Proposition** | Higher uncertainty increases the causal weight of ideas in governing behavior (§10.5.5). |
