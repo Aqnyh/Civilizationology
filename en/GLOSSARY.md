@@ -1,7 +1,7 @@
 # *Civilizationology* (*Wenming Lun*) — Standardized English Academic Glossary
 
 > **Purpose**: Establish rigorous, invariant English equivalents for the core theoretical vocabulary, analytical labels, and classical/contemporary citations across *Civilizationology* (《文明论》).
-> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08, 09 & 10) with forward compatibility for Chapters 11–26.
+> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08, 09, 10 & 11) with forward compatibility for Chapters 12–26.
 
 ---
 
@@ -100,3 +100,22 @@
 | 成心 / 日用而不知 / 习矣而不察 / 正名 | ***Chengxin*** (*Zhuangzi*) / ***Riyong er Buzhi*** (*Zhouyi*) / ***Xi er Bucha*** (*Mencius*) / ***Zhengming*** (*Analects*) | Four classical Chinese designations matching the four Western pillars (§10.5.3). |
 | 观念的现象学规定 | **Phenomenological Specification of Ideas** | Unreflective certainty about the world; strongest when it looks like "reality itself" (§10.5.4). |
 | 权重命题 | **Weight Proposition** | Higher uncertainty increases the causal weight of ideas in governing behavior (§10.5.5). |
+
+
+---
+
+## 6. Modes of Human Existence: Instinct, Ideas, and Consciousness (Chapter 11 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 三驱动（本能 / 观念 / 自我意识） | **Three Drives** (**Instinct**, **Ideas**, **Self-Consciousness**) | Individual-side dynamic engine replacing static four-dimensional state map (§11.0.2–11.0.3). |
+| 他意识 / 他意识衍生性 | **Other-Consciousness** (*Ta-Yishi*) / **Derivability of Other-Consciousness** | Prior to me, not mine, exempt from default audit, governing action; arrow points *toward me* (§11.1.4, §11.4.2). |
+| 自我意识延伸性 | **Extensibility of Self-Consciousness** | Arrow of extension points *from me* toward the future; I am the author (§11.4.2). |
+| 裂口 | **Rift** (*Liekou*) | Momentary crack in continuous heteronomous execution where self-interrogation breaks through (§11.3.1). |
+| 意识凝聚 | **Conscious Cohesion** (*Yishi Ningju*) | Repeated auditing of drives elevated into global control; three criteria: Nameable, Pausable, Rewritable (§11.3.3). |
+| 改写与确认 | **Rewriting and Affirmation** | Two valid outcomes of conscious intervention; audited inheritance ≠ unexamined obedience (§11.3.4). |
+| 创造＝凝聚×素材×传播 | **Creativity = Cohesion × Material × Transmission** | Three-variable product framework; only Cohesion belongs to the individual (§11.3.7). |
+| 可改写带宽 | **Rewritability Bandwidth** | Functional meaning of "higher": millennia (instinct) → centuries (ideas) → an afternoon (self-consciousness) (§11.4.2). |
+| 个人版驯化命题 | **Individual Domestication Proposition** | Human growth = cumulative domestication of heteronomous drives by self-consciousness (§11.4.5). |
+| 降级阶梯 / 升级阶梯 | **Demotion Ladder** (Civilizational) / **Promotion Ladder** (Individual) | Dual half-rings uniting intergenerational accumulation with independent thinking (§11.4.5). |
+| 冲动 / 教条 / 空转 | **Impulsivity** / **Dogmatism** / **Idling** | Three individual-side pathologies when one drive dominates unchecked (§11.4.5). |
