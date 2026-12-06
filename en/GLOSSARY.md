@@ -1,7 +1,7 @@
 # *Civilizationology* (*Wenming Lun*) — Standardized English Academic Glossary
 
 > **Purpose**: Establish rigorous, invariant English equivalents for the core theoretical vocabulary, analytical labels, and classical/contemporary citations across *Civilizationology* (《文明论》).
-> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08, 09, 10 & 11) with forward compatibility for Chapters 12–26.
+> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08, 09, 10, 11 & 12) with forward compatibility for Chapters 13–27.
 
 ---
 
@@ -119,3 +119,40 @@
 | 个人版驯化命题 | **Individual Domestication Proposition** | Human growth = cumulative domestication of heteronomous drives by self-consciousness (§11.4.5). |
 | 降级阶梯 / 升级阶梯 | **Demotion Ladder** (Civilizational) / **Promotion Ladder** (Individual) | Dual half-rings uniting intergenerational accumulation with independent thinking (§11.4.5). |
 | 冲动 / 教条 / 空转 | **Impulsivity** / **Dogmatism** / **Idling** | Three individual-side pathologies when one drive dominates unchecked (§11.4.5). |
+
+
+---
+
+## 7. Internal Architecture of Instinct, Ideas, and Consciousness (Chapter 12 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 认知（先天）vs. 观念（后天） | **Innate Cognition** (*Renzhi*) vs. **Acquired Idea** (*Guannian*) | Global convention: innate recognition–appraisal apparatus (unlearned ignition ring inside instinct) vs. acquired, transmissible mental-cultural representation. Ideas *never* become innate cognition (§12.1.0.5, §12.2.0.5). |
+| 欲望本源 / 欲望驱动 | **Desire Origin** / **Desire Drive** | Two aspects of one desire (not dualism): slow species/lifelong setpoint anchoring an *endpoint state* vs. sec–day actuator scheduling emotion (§12.1.1.1, Prop. 1). |
+| 行为菜单律 | **Behavioral Menu Law** | Emotion does not *select* an action; it *sets the menu of available options* (§12.1.1.4, Prop. 3). |
+| 直驱律 | **Direct-Drive Law** | Desire drive does not foresee consequences; reward is paid directly by biological substrate (proximate vs. ultimate cause; §12.1.1.5, Prop. 4). |
+| 满足的认知律 | **Cognitive-Cue Law of Satisfaction** | Satisfaction is judged by cognitive *cues/proxies*, not objective substance; dual portal for ideational hijacking and conscious yield extraction (§12.1.1.6, Prop. 5). |
+| 三大欲望体系（繁衍 / 机能 / 求生） | **Three Desire Systems** (**Reproductive**, **Bodily-Function**, **Survival**) | Partitioned by object into 9 sub-desires; differentially malleable: *expanded* / *scheduled* / *taken over* by ideas (§12.1.2.2). |
+| 依赖欲（依靠欲） | **Dependency Desire** | Fourth sub-desire of Survival; pair-dual of caregiving desire; persists despite capability independence (Social Baseline Theory; §12.1.1.6.3). |
+| 扩充定理 | **Expansion Theorem** | Any origin triggered by morphological cues can be expanded by ideas onto non-original objects (§12.1.3.3, Prop. 7). |
+| 认可的确证命题（D 类） | **Confirmation Proposition of Recognition** (Type-D) | Recognition desire seeks *confirmation* of "qualification to exist in one's own way"; others' approval is default path/compensation, not final content (§12.1.5.3 lead-in). |
+| 伪反省 / 情绪支配 | **Pseudo-Reflection** / **Emotional Domination** | Compliance ≠ endorsement; compliance is the rank-ordering of competing emotional intensities (§12.1.7.2, Prop. 11). |
+| 个体形态 / 组织外观 / 文明形态 | **Individual Morphology** (*Xingtai*) / **Organizational Appearance** / **Civilizational Form** | Individual morphology = desire parameters × ideational scripts sedimented through repetition (§12.1.8.2, Prop. 12). Layered terminology prevents anthropomorphizing collectives (§12.2.3.6). |
+| 涉入（规训 / 迎合） | **Ideational Entry** (*Sheru*: **Discipline** / **Catering**) | Two orthogonal modes by which external ideas become individually held: `institution → body & schedule` vs. `communicator → content & discourse` (§12.2.1.1, Prop. 13). |
+| 大规训 / 微规训 | **Macro-Discipline** / **Micro-Discipline** | Birth-assigned large-scale institutional discipline vs. choice-based small-group/community discipline (§12.2.1.6). |
+| 涉入的不对称律 | **Law of Asymmetric Entry** | Techno-social shifts raise macro-discipline unit cost while driving catering marginal cost → 0 (§12.2.1.6.6). |
+| 潜示（习惯化→背景化→形态化） | **Implicit Sedimentation** (*Qianshi*: **Habitization → Backgrounding → Morphologization**) | Non-audited pathway by which ideas settle into automatic context cues, unreflective certainty, and readable bodily form; inspectable & reversible (§12.2.3.1, Prop. 14). |
+| 简化 / 锐化 / 同化 | **Leveling** / **Sharpening** / **Assimilation** | Allport & Postman rumor triad governing transmission distortion (§12.2.2.1). |
+| 观念的三层分布（甲 / 乙 / 丙） | **Three-Tier Social Distribution of Ideas** (**Core Tier A**, **Simplified Tier B**, **Morphological Tier C**) | Coexisting versions & holder groups (`内核层 / 简化层 / 形态层`), orthogonal to L1–L4 existence layers (§12.2.2.5). |
+| 形态认知律 | **Law of Morphological Cognition** | Under information, attention, and social-risk cost bounds, most people cognize public affairs via morphology & narrative (§12.2.3.7, Prop. 15). |
+| 分离律 / 分层语言 | **Law of Separation** / **Layered Language** | Structural split between legitimacy (readable Tiers B/C) and effectiveness (consequence-checking Tier A), managed via public vs. operational language (§12.2.4.3, Prop. 16). |
+| 改削 / 正当化 | **Redaction (Alteration)** / **Justification** | Changing recorded facts vs. reframing their meaning (virtue analogy, restoration, necessary evil; §12.2.4.2). |
+| 被认可权（D 类引子） | **Authority of Recognition** (Type-D Lead-in) | Relationalist definition of power (*power = recognized relation*), isomorphic with Prop. 8 on possession (§12.2.4.5). |
+| 双向账（三本账 / 两笔代价） | **Double-Entry Ledger** (**Three Credit Ledgers**: Coordination, Meaning, Identity / **Two Cost Ledgers**: Homogeneity, Distortion) | Joint output of simplified-tier integration (§12.2.5.5, Prop. 17). |
+| 驯化的层级律 / 抬回甲层 | **Tier Law of Domestication** / **Escalating to the Core Tier** | Institutional domestication acts on Tiers B & C; escalating disputes back to Tier A breaks procedural handling (§12.2.5.4). |
+| 目标律 / 目标署名 | **Goal Law** / **Goal Signature** | Consciousness operates in goal-directed form; *who signs "enough"* distinguishes other-consciousness from self-consciousness (§12.3.2.3, Prop. 19). |
+| 框架律 | **Framework Law** | All consciousness unfolds within material, language, tool & criterion bounds; *material does not cross domains, capacity can* (§12.3.3.2, Prop. 20). |
+| 情绪对冲 | **Emotional Counterbalancing** | Checking one emotion with a stronger competing emotion (e.g., fear vs. possession); contrasted with genuine cohesion via five criteria (§12.3.5.3, Prop. 21). |
+| 取利律（五手法） | **Law of Yield Extraction** (*Quli*: Five Techniques) | Rearranging satisfaction conditions via cognitive layer: *reset standards, swap objects, shift timing, rename, switch confirmation source* (§12.3.6.3, Prop. 22). |
+| 意识驱动 | **Conscious Drive** (*Yishi Qudong*) | Reflexive operation taking desire- and idea-drives themselves as objects; audit criteria: *self-set standard, self-sustained action, resettable standard* (§12.3.6.5, Prop. 23). |
+| 成本律 / 分布律 | **Cost Law** / **Distribution Law** | Auditing is upfront, delayed-return, privately paid, and socially shared (§12.3.8.2, Prop. 24); unequal availability tracks cost structures, *not* human ranking (§12.3.9.7, Prop. 25). |
