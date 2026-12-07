@@ -1,7 +1,7 @@
 # *Civilizationology* (*Wenming Lun*) — Standardized English Academic Glossary
 
 > **Purpose**: Establish rigorous, invariant English equivalents for the core theoretical vocabulary, analytical labels, and classical/contemporary citations across *Civilizationology* (《文明论》).
-> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08, 09, 10, 11 & 12) with forward compatibility for Chapters 13–27.
+> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08, 09, 10, 11, 12 & 13) with forward compatibility for Chapters 14–27.
 
 ---
 
@@ -156,3 +156,27 @@
 | 取利律（五手法） | **Law of Yield Extraction** (*Quli*: Five Techniques) | Rearranging satisfaction conditions via cognitive layer: *reset standards, swap objects, shift timing, rename, switch confirmation source* (§12.3.6.3, Prop. 22). |
 | 意识驱动 | **Conscious Drive** (*Yishi Qudong*) | Reflexive operation taking desire- and idea-drives themselves as objects; audit criteria: *self-set standard, self-sustained action, resettable standard* (§12.3.6.5, Prop. 23). |
 | 成本律 / 分布律 | **Cost Law** / **Distribution Law** | Auditing is upfront, delayed-return, privately paid, and socially shared (§12.3.8.2, Prop. 24); unequal availability tracks cost structures, *not* human ranking (§12.3.9.7, Prop. 25). |
+
+
+---
+
+## 8. The Core and Forms of the World: Power, Class, Ideology & Convergence (Chapter 13 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 世界（结构性对象） | **The World** (Structural Field) | Totality of human collectives and their interactive configuration; a *field*, not a 9th scale or unified unit (§13.1.1). |
+| 世界形态（三张面孔） | **World Form** (**Power Face**, **Class Face**, **Cognitive/Ideological Face**) | Readable configuration of power distribution, domination structure, and cognitive divergence sedimented by long-term collective interaction (§13.1.3, Prop. 26). |
+| 竞争默认律 | **Law of Default Competition** | Competition requires no reason; cooperation requires reasons (parallel to Ch. 09 default disorder; §13.2.1, Prop. 27). |
+| 力量的四张面孔（武力 / 财富 / 规则 / 承认） | **Four Faces of Power** (**Force**, **Wealth**, **Rules**, **Recognition**) | Progressively lower-cost clearing instruments backed by earlier faces; power becomes order via recognition (§13.2.7). |
+| 支配的理所当然化 | **Naturalization of Domination** | Three Steps (Violence → Interest → Legitimacy) + Three Faces (Decision → Agenda → Preference); highest-efficiency domination needs no strike (§13.3.2–.3, Prop. 28). |
+| 阶级的五锚（权力 / 财富 / 文化 / 制度 / 认同） | **Five Anchors of Class** (**Power**, **Wealth**, **Culture**, **Institution**, **Identity**) | Mechanisms fixing stratification across generations; institutional and identity anchors endure longest (§13.3.4). |
+| 意识形态整合律 | **Law of Ideological Integration** | Ideology = packaged macro-form of ideas (World Picture + Value Ranking + Friend–Enemy List); mechanism = *naming interests as principles + naming fears as threats* (§13.4.1, §13.4.3, Prop. 29). |
+| 生成机制（三机制＋一回路） | **Generative Mechanism (Three Mechanisms + One Loop)** | Non-terminating drives + no final arbiter + non-negotiable disagreement + stabilizing loop (sedimentation & self-explanation) (§13.5.4, Prop. 30). |
+| 世界内核（三翼：处处求核，尚无共核） | **The Core of the World (Three Wings: "Core-Seeking Everywhere; No Shared Core Yet")** | Nominal/Actual split (Structural) + Endlessness of drives (Dynamic) + Default entropy (Material) (§13.6.2, Prop. 31). |
+| 混沌界（未完成的收敛） / 世界意识 | **The Chaos Boundary (Unfinished Convergence)** / **World Consciousness** | Essence of the world is chaos, suppressed within a bounded band by converging consensus acting as *World Consciousness* (H2 no single sovereign + H3 rising aggregate order; §13.7.4, Prop. 32). |
+| 生产力四字判据（能 / 多 / 易 / 廉） | **Fourfold Productivity Criterion** (**Capability**, **Volume**, **Ease**, **Low Cost**) | Comparative standard of institutional advancement across typical production units (§13.8.4). |
+| 社会意识 | **Social Consciousness** | Observable aggregate state of externalized thinking and agency supplying institutional *increments* (vs. stock reproduction; §13.8.5). |
+| 王朝更迭 vs. 制度迭代 | **Dynastic Change** vs. **Institutional Iteration** | Cyclical personnel replacement within fixed rules vs. directional, irreversible replacement of fundamental rules (§13.8.6). |
+| 意识倒悬 | **Consciousness Inversion** | Consciously cohesive actors below + desire/idea-driven actors above → dynastic turnover upon elite loss of control; discriminating marker = outside capability origin (§13.9.2, Prop. 33). |
+| 文明的收敛三义（名词 / 过程 / 终态） | **Three Convergent Senses of Civilization** (**Noun**, **Process**, **Terminal State**) | Converging collective meeting Civ-2 threshold; ongoing correction of chaos; state of having found the convergence path (§13.10.4, Prop. 34). |
+| 世界收敛 / 共识的集中 | **World Convergence** / **Consensus Concentration** | Narrowing of disparate practices on identical tasks toward shared standards, metrics, or procedures (§13.7.3, §13.10.3). |
