@@ -1,7 +1,7 @@
 # *Civilizationology* (*Wenming Lun*) — Standardized English Academic Glossary
 
 > **Purpose**: Establish rigorous, invariant English equivalents for the core theoretical vocabulary, analytical labels, and classical/contemporary citations across *Civilizationology* (《文明论》).
-> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08, 09, 10, 11, 12, 13 & 14) with forward compatibility for Chapters 15–28.
+> **Scope**: Core framework (`README.md`, Chapters 05, 07, 08, 09, 10, 11, 12, 13, 14 & 15) with forward compatibility for Chapters 16–28.
 
 ---
 
@@ -207,3 +207,26 @@
 | 方向律 / 过程律 | **Direction Law** / **Process Law** | Cohesion has no metric or threshold—only a clear direction (thinking replacing impulse and blind compliance; §14.5.3, Prop. 42); it is a process with costs, conditions, and benefits, not a moral imperative (§14.5.7, Prop. 43). |
 | 条件律（主观一项 / 客观六项） | **Condition Law** | One irreplaceable subjective condition (*thinking*) + six shareable objective conditions (*feedback, time/attention, material density, mentorship, error tolerance, diverse confirmation sources*), unevenly distributed by class (§14.6.3–.8, Prop. 44). |
 | 错配律 | **Mismatch Law** | In most eras, those who perceive structural problems do not occupy positions capable of altering structures; convergence during crises does not guarantee direction (§14.7.3, Prop. 45). |
+
+
+---
+
+## 10. Consciousness of Consciousness and Its Tools: Intelligence, Two Domains, and Interest Typology (Chapter 15 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 智力＝主宰度 | **Intelligence = Degree of Sovereignty** | Degree to which conscious drive masters desire drive and ideational drive; observable form = *how far criteria can be rewritten*; non-metric, non-ranking, domain-indexed (§15.1.6, Prop. 46). |
+| 依赖律 / 上限律 / 反比律 | **Dependency Law** / **Ceiling Law** / **Inverse-Cue Law** | Three laws of intelligence: (1) *generating* (vs. *inheriting*) criteria depends on conscious drive; (2) sovereignty sets the *reconstructible ceiling* of components, not raw capacity; (3) higher cognitive tiers rely on fewer, deeper surface cues (§15.1.3–.5). |
+| 两域律（业务领域 / 自我领域） | **Two-Domain Law** (**Craft-Domain** / **Self-Domain**) | Cut by *mode of entry* (orthogonal to Ch. 14's stage cut): Craft-Domain is scaffold-induced (criteria internal, immediate feedback, finite material ceiling, autotelic meaning); Self-Domain is self-initiated against external ideas and internal instincts (no structural ceiling, only cost ceiling); domains do not auto-link (§15.2.1–.4, Prop. 47). |
+| 意识体 | **Conscious Agent** (*Yishiti*, Orientation Designation) | One who clearly knows they must traverse the barriers of desire domination and ideational manipulation to build their own cognitive framework, and moves in that direction; *orientation* rather than *attainment* or *identity* (§15.3.2). |
+| 利益（直接利益 / 间接利益） | **Interests** (**Direct Interests** / **Indirect Interests**) | Direct interests = what directly yields experiential states (pleasure, worth, meaning, happiness, empathic surge, beauty of life); Indirect interests = what raises the probability of direct interests (§15.3.5). |
+| 利益分型律 | **Law of Interest Typology** (*Liyi Fenxing*) | Deductive procedure deriving personal arrangement from biological-cognitive constitution without anchoring pre-set moral targets; outputs a revisable *ledger*, not a universal answer (§15.3.7, Prop. 48). |
+| 权力处境律 / 三大资本 | **Law of the Power Predicament** / **Three Capitals of Power** | Power = positional-relational reading requiring continuous maintenance, un-storable, relative (no "enough"), costly to exit; *Direct Power*, *Assets*, and *Social Networks* (§15.4.6, §15.5.4, Prop. 49). |
+| 间接利益律（五项排序） | **Law of Indirect Interests** | Five items ordered by crisis non-substitutability: **Life → Health → Power → Money → Capability**; under normal conditions, **Capability** is acquired first (§15.5.8, Prop. 50). |
+| 情绪律 | **Law of Emotion** | Emotion = readout when a desire gap is touched; performs localization, energizing, and single-episode bookkeeping; maximization occurs on the *cost side*, not output side (§15.6.1.5.3, Prop. 51). |
+| 情感律（存储地址 / 持续来源 / 被动情感） | **Law of Affective Attachment** (**Storage Address** / **Ongoing Source** / **Passive Affective Interest**) | Accumulated emotions anchored to an object; highest agency (colors criteria weights); *admissible in the ledger, inadmissible as decision criterion*; four strategies: build channels, build protocols, remain exit-capable, withhold decision-making (§15.6.2.7, Prop. 52). |
+| 表达利益 / 表达律（感知 / 掌握 / 创作 / 收获） | **Expressive Interest** / **Law of Expression** (**Perception**, **Mastery**, **Creation**, **Harvest**) | Layer 3 direct interest: externalizing internal states into receivable forms; strategic unit is *deployment* (*Expressive Deployment*) rather than routine channel (§15.6.3.7, Prop. 53). |
+| 消费律 | **Law of Consumption** | Desire governs satisfaction, not judgment; consciousness selects deployment, desire executes enjoyment; interests are for consumption, not external performance metrics (§15.6.4.3, Prop. 54). |
+| 三层律（不可通约声明） | **Three-Tier Law** (**Incommensurability Declaration**) | Desire → Affective Attachment → Expression stand in a *generative* (non-convertible) relation with rising thresholds; lower tiers cannot compensate upper tiers (§15.6.0, §15.6.5, Prop. 55). |
+| 成本判据律 | **Law of Cost Criteria** | Cost = consumed indirect interests (**Energy**, **Time**, **Money**, **Risk**); compare in common units where commensurable, check against ledger weights where incommensurable; evaluate risk by *"what remains if the worst occurs"* (§15.7.6, Prop. 56). |
+| 余量（共同前提） | **Margin** (*Yuliang*, Unseen Shared Prerequisite) | Residual energy, attention, and disposable time; shared physical prerequisite underlying intelligence, self-domain entry, and interest deployment (§15.9.2). |
