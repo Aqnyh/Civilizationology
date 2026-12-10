@@ -241,3 +241,20 @@
 | 任意权力 | **Arbitrary Power** (*Renyi Quanli*) | Uncontrolled power meeting three joint criteria: unaccountable, unconstrained by commonly known rules, and unilaterally altering others' option sets (Pettit / SEP; §16.6.1.3). |
 | 形态输出 | **Form Output** (*Xingtai Shuchu*) | External presentation crafted for ideas/desires/culture/emotion (persona, brand personality, national image); distinguished from an emotional moment by having a conscious caller (§16.9.9). |
 | 等靠要 | **Wait-Rely-Demand** (*Deng-Kao-Yao*) | Normal cost-saving state of relying on others' arrangements in everyday life; fails only on public decisions determining everyone's life conditions (§16.9.10). |
+
+---
+
+## 12. Haven: Integrated Provision for Idea- and Desire-Driven States (Chapter 17 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 乐园（体系义） | **Haven** (*Leyuan*, Systemic Sense) | Singular, uncountable provision system oriented primarily toward *receivability*, organized by *adaptation*, with Designer, Provision-Objects, Boundary, and Transmission; contains Ch. 16's environmental sense (§17.1.1–.2, Prop. 66). |
+| 供给物 | **Provision-Object** (*Gongjiwu*) | Narratives, explanations, aesthetics, behavioral scripts, and modes of existence supplied by Haven; divided into propositional and concrete (Exemplar) forms (§17.1.2, §17.1.6). |
+| 榜样 | **Exemplar** (*Bangyang*) | Concrete person, collective, or figure followed spontaneously (often unconsciously) without requiring endorsement or comprehension; minimal unit of Haven transmission (§17.1.6, Prop. 67). |
+| 可供给性 / 简并—代偿律 | **Providability** (*Kegongjixing*) / **Degeneracy–Compensation Law** | Domain-specific state formed by six chained features (Degeneracy → Time-Horizon → Intimate Proximity → Compensation → Manageability → Compensatory Certainty); rational cost approximation, never human ranking (§17.3.8, Prop. 69). |
+| 三项管理（情绪 / 情感 / 观念） | **Tripartite Management** (**Emotion**, **Affective Attachment**, **Ideas**) | Operational interfaces: Emotion = entry, Affective Attachment = collateral, Ideas = skeleton; ideational cost transfers across generations (§17.4, Prop. 70). |
+| 意识本源 | **Consciousness-Source** (*Yishi Benyuan*) | External supplier of cognitive parts and frameworks used for thinking; distinct from self-consciousness itself (§17.5.3). |
+| 适配域 | **Adaptation Domain** (*Shipeiyu*) | Sub-zone of the singular Haven system partitioned by drive parameters under unified inter-domain rules (§17.7.2, Prop. 73). |
+| 批覆 / 针对 / 集合 / 传递 | **Broadcast** / **Targeting** / **Assembly** / **Transmission** | Four self-sustaining systemic properties producing dual-layer output (targeted-detailed / omnidirectional-brief); Targeting adopts weak thesis only (§17.8, Prop. 74). |
+| 明化（可见 / 可退 / 可问） | **Explication** (*Minghua*: **Visible**, **Exitable**, **Questionable**) | Normative disclosure path placing Haven's existence, supply, boundary, and decision-makers in an inspectable public register without broadcasting destabilizing shock (§17.9.5, Prop. 75). |
+| 乐园思想 | **Haven-Thought** (*Leyuan Sixiang*) | Thinking about the world from Haven's structural vantage: stratified without self-deception, receivability-aware, boundary-conscious (§17.10.1, Prop. 76). |
