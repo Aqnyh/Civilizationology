@@ -337,3 +337,17 @@
 | 参数商品 / 乐园商品 / 平台归聚 | **Parameter Goods** / **Haven Goods** / **Platform Aggregation** (*Pingtai Guiju*) | Specification-comparable vs. scenario-translated goods; consolidating universal market platforms into an open, portable, accountable public entry (§21.7.6–.7, Props. 143–144). |
 | 三层归属律 | **Law of Three-Tier Belonging** | Non-reversible stack: Economic Livelihood (base) → Behavior & Ideas (middle) → Need Fulfillment (top); missing any tier yields livestock-feeding, pyramid scheme, or tittytainment (§21.8.1, Prop. 145). |
 | 制度归属 / 主社 / 分账 | **Institutional Belonging** / **Active Sociality** (*Zhushè*, Lead-In) / **Separated Ledgers** (*Fenzhang*) | Belonging for consciously driven states: Predictable/Questionable/Exitable/Inheritable institutions as floor + proactive value-first sociality separating affection (gifts) from interest (contracts) (§21.9, Prop. 146). |
+
+---
+
+## 17. Transformation of Private Ownership & Financial Restructuring (Chapter 22 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 三权分立（所有权 / 决策权 / 获益权） | **Tripartite Separation of Powers** (**Ownership**, **Decision Power**, **Benefit Power**) | Unbundling ownership into share/seniority, non-transferable operational command, and tiered claiming across distinct bearers; five obligations (*safety, quality, environment, labor floor, compliance*) remain inseparable (§22.2, Prop. 149). |
+| 共有部分 / 自有部分 / 接管五闸 | **Common Portion** / **Private Portion** / **Five Takeover Gates** | Triggered crisis takeover eligibility for non-substitutable critical organizations (normal non-interference; Five Gates: *Trigger, Time-Limit, Compensation, Return, Systemic Audit*) vs. Dual-Source Private Portion (§22.3, Props. 150–151). |
+| 组织动作 / 双源所有权 | **Organizational Action** (*Zuzhi Dongzuo*) / **Dual-Source Ownership** | Irreplaceable orchestration of people, resources, and information into sustainable order; Private Portion splits 50/50 (calibratable parameter by 1-year post-replacement recoverability) between Funders and Operational Management (§22.4, Prop. 152). |
+| 异化权力资本 / 终产者 | **Alienated Power-Capital** / **Terminal Owner** (*Zhongchanzhe*) | Money converted into a positional option on others' option sets when decision power is purchasable; structural limit where one actor controls all critical organizations (§22.5.2.3, Prop. 153). |
+| 两层四份 / 同顺位 | **Two-Tier, Four-Share Distribution** / **Equal Seniority** (*Tongshunwei*) | Non-reversible sequence: Task Share (≤10% Decision / ≥90% Execution) → Reserves → Owner Equity (≤50% of Residual, split 50/50 *pari passu* between Funders and Operators) (§22.6, Props. 155–156). |
+| 三制回收 / 额度递进 | **Three-Regime Recovery** (**Economic**, **Completion**, **Efficacy**) / **Quota Progression** | Strict single-regime recovery recognizing cash or verified acceptance only (never valuation); non-transferable central quotas scaled by cross-cycle performance (§22.9, Props. 159–160). |
+| 总账四闸 / 决定五闸 | **Master Ledger Four Gates** / **Decision Five Gates** | Currency/data gates (*Purpose Limitation, Data Minimization, Auditability, Exitability/Cash*) + investment gates (*Public Rules, Co-Sourcing, Recomputability, Falsifiability, Independent Supervision*); strictly distinct from Ch. 23's Full-Information Four Gates (§22.10, Props. 161–162). |
