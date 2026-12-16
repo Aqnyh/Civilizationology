@@ -351,3 +351,19 @@
 | 两层四份 / 同顺位 | **Two-Tier, Four-Share Distribution** / **Equal Seniority** (*Tongshunwei*) | Non-reversible sequence: Task Share (≤10% Decision / ≥90% Execution) → Reserves → Owner Equity (≤50% of Residual, split 50/50 *pari passu* between Funders and Operators) (§22.6, Props. 155–156). |
 | 三制回收 / 额度递进 | **Three-Regime Recovery** (**Economic**, **Completion**, **Efficacy**) / **Quota Progression** | Strict single-regime recovery recognizing cash or verified acceptance only (never valuation); non-transferable central quotas scaled by cross-cycle performance (§22.9, Props. 159–160). |
 | 总账四闸 / 决定五闸 | **Master Ledger Four Gates** / **Decision Five Gates** | Currency/data gates (*Purpose Limitation, Data Minimization, Auditability, Exitability/Cash*) + investment gates (*Public Rules, Co-Sourcing, Recomputability, Falsifiability, Independent Supervision*); strictly distinct from Ch. 23's Full-Information Four Gates (§22.10, Props. 161–162). |
+
+
+---
+
+## 15. Civilizational Law: Adjudication, Compensation, Supervision, and Transition (Chapter 23 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 文明法 | **Civilizational Law** | Body of law where every statute is bottom-up auditable back to the apex objective (maximization of all humanity's interests) via coexistence, commons, and consensus (§23.0.2, §23.2.1). |
+| 过渡法 | **Transitional Law** | Temporary, iterative, sunset-bound statutes bridging legacy order to terminal Civilizational Law (§23.0.2, §23.3.1, §23.3.8). |
+| 纸面授权 / 形式信用 | **Paper Authorization** / **Formal Credit** | Self-authorizing power clauses that borrow shared institutional credibility without generating legitimacy (§23.1.2, Prop. 165). |
+| 分层拟合 / 正义外壳 | **Stratified Fitting** / **Justice Shell** | Contradictory statutory clauses supplying separate ideational strata; rhetorical justice wrappers subject to inflationary depreciation (§23.1.4–23.1.5, Props. 167–168). |
+| 判定法 / 状态延滞 | **Adjudication Law** / **State Hysteresis** | Capability-revocation branch grounded in coexistence (not pain infliction); persists until adjudicator-burdened exit conditions are met (§23.3.2–23.3.3, Props. 174–178). |
+| 客观可能性推导 / 模糊性原则 | **Objective Possibility Derivation** / **Principle of Epistemic Fuzziness** | Four-step comparative fact-finding (full disclosure → parallel derivations → plausibility/probability comparison → highest account + explicit exclusion reasons) with tiered proof standards (§23.3.5, Prop. 180). |
+| 赔偿法 / 诉权分置 / 契约模板 | **Compensation Law** / **Split Standing** / **Contract Templates** | Loss-filling branch strictly separated from adjudication (non-offsetting); private standing for compensation vs. public standing for adjudication; AI-audited public contract templates (§23.3.6, Props. 181–183). |
+| 监督法 / 监督五道闸 | **Supervision Law** / **Five Supervision Gates** | Private standing with revenue-sharing and non-violent insider leniency breaking the "exit = loss" adhesive, bounded by five anti-abuse gates and periodic trust audits (§23.3.7, Prop. 184). |
