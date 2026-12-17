@@ -367,3 +367,16 @@
 | 客观可能性推导 / 模糊性原则 | **Objective Possibility Derivation** / **Principle of Epistemic Fuzziness** | Four-step comparative fact-finding (full disclosure → parallel derivations → plausibility/probability comparison → highest account + explicit exclusion reasons) with tiered proof standards (§23.3.5, Prop. 180). |
 | 赔偿法 / 诉权分置 / 契约模板 | **Compensation Law** / **Split Standing** / **Contract Templates** | Loss-filling branch strictly separated from adjudication (non-offsetting); private standing for compensation vs. public standing for adjudication; AI-audited public contract templates (§23.3.6, Props. 181–183). |
 | 监督法 / 监督五道闸 | **Supervision Law** / **Five Supervision Gates** | Private standing with revenue-sharing and non-violent insider leniency breaking the "exit = loss" adhesive, bounded by five anti-abuse gates and periodic trust audits (§23.3.7, Prop. 184). |
+
+---
+
+## 19. Criteria and Integration: Symbiosis Adjudication, Chaotic Organization & Harmonization (Chapter 24 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 共生判定（强／弱／负／未判定） | **Symbiosis Adjudication** (**Strong / Weak / Negative / Unadjudicated**) | Auditable determination of an actor's sustained state (*Subjective Agency × Objective Unity*) in a specific matter, period, and domain; governs *allocation ("giving")* only, never deprivation ("taking") (§24.1, Props. 188–191). |
+| 善意负共生 / 恶意负共生 | **Well-Intentioned Negative Symbiosis** / **Malicious Negative Symbiosis** | Net harm from capability/info/goal failure (remedy: train/reassign) vs. other-negating direction yielding accidental net gain (luck never launders hostile direction; §24.1.3, Prop. 189). |
+| 统合 / 能力准入 / 道德表演律 | **Integration** / **Capability Entry** / **Law of Moral Performance** | Overlap of interest structures (Public, Self, Love, Small-Group) via verifiable new positions rather than belief uniformity; abolishes unobservable virtue vetting while keeping behavioral floors (§24.2, Props. 192–196). |
+| 信任贴现 / 枚举律 / 机械化边界 | **Trust Discount** / **Law of Enumeration** / **Mechanization Boundary** | Trust as a cost-saving discount under information scarcity; enumerate 5 deviation classes + logs + idempotence; Execution Slots are replaceable while Expressive Sources are irreplaceable (§24.3.1–.3, Props. 197–199). |
+| 节点（机构）/ 节点挤出 / 节点转交 | **Node (Institutional)** / **Node Extrusion** / **Node Transfer** | Geographically bounded institution with rotatable Decision Layer extruding decisions via public rules and Consensus Extraction; shifts executive power over others' option sets from individuals to Nodes (Rules → Workflows → Adjudication; §24.3.5, §24.4.2, Props. 201, 203). |
+| 生存期望 / 权力矛盾 / 岗位均衡 | **Survival Expectation** / **Power Contradiction** / **Positional Equilibrium** | Probability of stable existence amid irreducible risk; dissolving the chaotic paradox of seeking power for security via predictability, risk-sharing & appealability; equalizing domination gaps without crude income egalitarianism (§24.4.3–.4, Props. 204–205). |
