@@ -380,3 +380,23 @@
 | 信任贴现 / 枚举律 / 机械化边界 | **Trust Discount** / **Law of Enumeration** / **Mechanization Boundary** | Trust as a cost-saving discount under information scarcity; enumerate 5 deviation classes + logs + idempotence; Execution Slots are replaceable while Expressive Sources are irreplaceable (§24.3.1–.3, Props. 197–199). |
 | 节点（机构）/ 节点挤出 / 节点转交 | **Node (Institutional)** / **Node Extrusion** / **Node Transfer** | Geographically bounded institution with rotatable Decision Layer extruding decisions via public rules and Consensus Extraction; shifts executive power over others' option sets from individuals to Nodes (Rules → Workflows → Adjudication; §24.3.5, §24.4.2, Props. 201, 203). |
 | 生存期望 / 权力矛盾 / 岗位均衡 | **Survival Expectation** / **Power Contradiction** / **Positional Equilibrium** | Probability of stable existence amid irreducible risk; dissolving the chaotic paradox of seeking power for security via predictability, risk-sharing & appealability; equalizing domination gaps without crude income egalitarianism (§24.4.3–.4, Props. 204–205). |
+
+
+---
+
+## 20. Legitimacy, Form, and Explication (Chapter 25 Core)
+
+| Chinese Term | Standardized English Term | Analytical Scope / Reference |
+| :--- | :--- | :--- |
+| 形态判定 / 审美窄化 | **Morphological Judgment** / **Aesthetic Narrowing** | Haven-domain actors judge via recognizable external forms; uniform supply narrows criteria to a single template (§25.1.1, Prop. 207). |
+| 形态五道闸 | **Five Gates of Form** | Verifiability, Traceability, Non-Concealment of Costs, Anti-Narrowing, Non-Exclusivity as Criterion (§25.1.4, Prop. 208). |
+| 制度性利己 | **Institutional Self-Interest** | Fixed auditable rules where executors' verifiable returns grow if and only if public increments expand (§25.1.5, §25.1.7, Prop. 209, 211). |
+| 人民（窄义）/ 正当性结算者 | **"The People" (Narrow Sense)** / **Legitimacy Settlers** | Dynamic, issue-specific state combining Epistemic Capacity + Relational Influence + Willingness to Participate; strictly distinct from Beneficiary Scope (All Humanity) and Participation Eligibility (All Symbionts) (§25.1.6, Prop. 210). |
+| 公众人物 / 匿名权 | **Public Figure** / **Right to Anonymity** | Voluntary interface representative bearing symmetrical attention and risk; non-public contributors retain external anonymity with internal real-name traceability (§25.2.1–.3, Prop. 213–214). |
+| 明化体系 / 明化清单 | **Explication System** / **Explication Register** | Curated public disclosure governed by Publicity, Judgmental Necessity, and Irreplaceability across four delivery modes (§25.3.1, Prop. 216). |
+| 场域视图 vs. 人的视图 | **Field View** vs. **Person View** | Explication opens location-and-time public-space views while reserving person-level retrieval strictly for authorized, logged delivery (§25.3.2, Prop. 217). |
+| 全信息收集系统 / 最小交付 | **Full-Information Collection System** / **Minimal Delivery** | Distributed integration + event-triggered retention + hardware edge destruction + four-tier minimal delivery + six-item access logging; predicts *events*, never *persons* (§25.4.1–.2, Prop. 219–221). |
+| 隐私重定义 | **Redefined Privacy** | Enforceable rights to Know, Object, and Hold Accountable over information flow (replacing mere invisibility only after capability, logging, and accountability hold; §25.4.4, Prop. 222). |
+| 表达模型 | **Expression Model** | Executable, logically recomputable, authoritatively sourced operational manual competed in Nodes (§25.4.5, §25.5.4). |
+| 节点组织 / 共识提取器（操作版） | **Node Organization** / **Operational Consensus Extractor** | Geographically bounded public decision institutions running a 6-step blind model competition (Theoretical > Empirical > Customary) outperforming voting and discussion (§25.5.1–.6, Prop. 225–229). |
+| 正当性三件套 | **The Legitimacy Triad** | Legitimacy = Institutions (Criteria & Decisions) + Form (Reception) + Explication (Verification) (§25.5.7, Prop. 230). |
